@@ -1,0 +1,6 @@
+{
+  "name": "PhishGuard",
+  "description": "An AI-powered web scanner that detects phishing URLs and malicious email messages in real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
